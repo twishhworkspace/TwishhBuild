@@ -1,0 +1,228 @@
+{
+  "users": [
+    {
+      "id": "USR-001",
+      "role_id": "ROLE-MASTER",
+      "role_code": "master_admin",
+      "name": "Master Admin",
+      "email": "twishhworkspace@gmail.com",
+      "password": "Pal@2004",
+      "phone": "8805132884",
+      "firm_id": null,
+      "firm_name": "Twishh Global Platform",
+      "avatar": "⚡",
+      "created_at": "2026-08-20T11:45:04.274Z"
+    },
+    {
+      "id": "USR-002",
+      "role_id": "ROLE-ADMIN",
+      "role_code": "admin",
+      "firm_id": "FIRM-001",
+      "name": "Jigar Patel",
+      "email": "jigar288235@gmail.com",
+      "password": "jigar@123.",
+      "phone": "+91 9408410518",
+      "firm_name": "Sankalp Group",
+      "gst_no": "",
+      "avatar": "👨‍💼",
+      "status": "ACTIVE",
+      "created_at": "2026-08-20T11:54:07.394Z"
+    },
+    {
+      "id": "USR-003",
+      "role_id": "ROLE-ADMIN",
+      "role_code": "admin",
+      "firm_id": "FIRM-002",
+      "name": "Rajesh Sharma",
+      "email": "rajesh@horizoninfra.com",
+      "password": "password123",
+      "phone": "9876543210",
+      "firm_name": "Horizon Infra Corp",
+      "gst_no": "",
+      "avatar": "👨‍💼",
+      "status": "ACTIVE",
+      "created_at": "2026-08-20T12:11:21.988Z"
+    }
+  ],
+  "roles": [
+    {
+      "id": "ROLE-MASTER",
+      "name": "Master Admin",
+      "code": "master_admin",
+      "description": "Platform Superadmin: View global cross-company analytics, manage tenant workspaces, reset company admin credentials"
+    },
+    {
+      "id": "ROLE-ADMIN",
+      "name": "Company Admin",
+      "code": "admin",
+      "description": "Company Administrator: Manage company projects, work orders, assign engineers & contractors, generate bills"
+    },
+    {
+      "id": "ROLE-ENGINEER",
+      "name": "Engineer",
+      "code": "engineer",
+      "description": "Site operations: View assigned projects, review contractor measurements, submit verified measurements"
+    },
+    {
+      "id": "ROLE-DIRECTOR",
+      "name": "Director / Accountant",
+      "code": "director_accountant",
+      "description": "Financial authority: Review comparison sheets, approve quantities, request re-measurement, generate running bills, release payments"
+    },
+    {
+      "id": "ROLE-CONTRACTOR",
+      "name": "Contractor",
+      "code": "contractor",
+      "description": "Field execution: View assigned work orders, submit physical bill entries and itemized measurements, view status and running bills"
+    }
+  ],
+  "projects": [],
+  "work_orders": [],
+  "work_order_items": [],
+  "work_stages": [],
+  "measurements": [],
+  "measurement_items": [],
+  "measurement_attachments": [],
+  "approvals": [],
+  "running_bills": [],
+  "payments": [],
+  "audit_logs": [
+    {
+      "id": "LOG-001",
+      "version": "V1",
+      "user_id": "USR-001",
+      "user_name": "Master Admin",
+      "role": "Admin",
+      "action": "Updated User Profile",
+      "entity": "users",
+      "entity_id": "USR-001",
+      "details": "Updated details for Master Admin (master_admin)",
+      "timestamp": "2026-08-20T11:50:20.546Z"
+    },
+    {
+      "id": "LOG-002",
+      "version": "V1",
+      "user_id": "USR-002",
+      "user_name": "Jigar Patel",
+      "role": "Admin",
+      "action": "Registered Company Workspace",
+      "entity": "firms",
+      "entity_id": "FIRM-001",
+      "details": "Registered company \"Sankalp Group\" and provisioned Company Admin account for Jigar Patel (jigar288235@gmail.com)",
+      "timestamp": "2026-08-20T11:54:07.397Z"
+    },
+    {
+      "id": "LOG-003",
+      "version": "V1",
+      "user_id": "USR-002",
+      "user_name": "Jigar Patel",
+      "role": "Admin",
+      "action": "Updated User Profile",
+      "entity": "users",
+      "entity_id": "USR-002",
+      "details": "Updated details for Jigar Patel (admin)",
+      "firm_id": null,
+      "is_master": false,
+      "timestamp": "2026-08-20T12:08:27.139Z"
+    },
+    {
+      "id": "LOG-004",
+      "version": "V1",
+      "user_id": "USR-003",
+      "user_name": "Rajesh Sharma",
+      "role": "Admin",
+      "action": "Registered Company Workspace",
+      "entity": "firms",
+      "entity_id": "FIRM-002",
+      "details": "Registered company \"Horizon Infra Corp\" and provisioned Company Admin account for Rajesh Sharma (rajesh@horizoninfra.com)",
+      "firm_id": null,
+      "is_master": false,
+      "timestamp": "2026-08-20T12:11:21.988Z"
+    },
+    {
+      "id": "LOG-005",
+      "version": "V1",
+      "user_id": "USR-004",
+      "user_name": "Rajesh Sharma",
+      "role": "Admin",
+      "action": "Registered Company Workspace",
+      "entity": "firms",
+      "entity_id": "FIRM-003",
+      "details": "Registered company \"Horizon Infra Corp\" and provisioned Company Admin account for Rajesh Sharma (rajesh_1787227913327@horizoninfra.com)",
+      "firm_id": null,
+      "is_master": false,
+      "timestamp": "2026-08-20T12:11:53.334Z"
+    },
+    {
+      "id": "LOG-006",
+      "version": "V1",
+      "user_id": "USR-001",
+      "user_name": "Master Admin",
+      "role": "Master Admin",
+      "action": "Master Admin Updated User Account",
+      "entity": "users",
+      "entity_id": "USR-004",
+      "details": "Updated details for Rajesh K. Sharma (rajesh_1787227913327@horizoninfra.com)",
+      "firm_id": "FIRM-003",
+      "is_master": true,
+      "timestamp": "2026-08-20T12:11:53.338Z"
+    },
+    {
+      "id": "LOG-007",
+      "version": "V2",
+      "user_id": "USR-004",
+      "user_name": "Rajesh Kumar Sharma",
+      "role": "Company Admin",
+      "action": "Updated Profile Details",
+      "entity": "users",
+      "entity_id": "USR-004",
+      "details": "Updated details for Rajesh Kumar Sharma (rajesh_1787227913327@horizoninfra.com)",
+      "firm_id": "FIRM-003",
+      "is_master": false,
+      "timestamp": "2026-08-20T12:11:53.341Z"
+    }
+  ],
+  "material_deductions": [],
+  "mobilization_advances": [],
+  "dlp_records": [],
+  "firms": [
+    {
+      "id": "FIRM-001",
+      "name": "Sankalp Group",
+      "legal_name": "Sankalp Group",
+      "gst_no": "",
+      "pan_no": "",
+      "address": "Corporate Headquarters",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": "",
+      "email": "jigar288235@gmail.com",
+      "phone": "+91 9408410518",
+      "bank_name": "",
+      "bank_account_no": "",
+      "bank_ifsc": "",
+      "is_default": false,
+      "status": "ACTIVE",
+      "created_at": "2026-08-20T11:54:07.394Z"
+    },
+    {
+      "id": "FIRM-002",
+      "name": "Horizon Infra Corp",
+      "legal_name": "Horizon Infra Corp",
+      "gst_no": "",
+      "pan_no": "",
+      "address": "Corporate Headquarters",
+      "city": "Ahmedabad",
+      "state": "Maharashtra",
+      "pincode": "",
+      "email": "rajesh@horizoninfra.com",
+      "phone": "9876543210",
+      "bank_name": "HDFC Bank Ltd",
+      "bank_account_no": "502000346785",
+      "bank_ifsc": "HDFC0001234",
+      "is_default": false,
+      "status": "ACTIVE",
+      "created_at": "2026-08-20T12:11:21.988Z"
+    }
+  ]
+}

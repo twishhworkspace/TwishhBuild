@@ -1,0 +1,32 @@
+{
+  "name": "contractor-work-management-system",
+  "version": "1.0.0",
+  "description": "Modular Construction Contractor Management System (MVP) with decoupled frontend, backend, and database folders",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node backend/server.js",
+    "seed": "node database/seed.js",
+    "verify": "node backend/scripts/verify_system.js",
+    "verify:workflow": "node backend/scripts/verify_quotation_workflow.js",
+    "verify:users": "node backend/scripts/verify_user_management.js",
+    "verify:retention": "node backend/scripts/verify_retention_clearance.js",
+    "verify:amend": "node backend/scripts/verify_baseline_amendment.js",
+    "verify:features": "node backend/scripts/verify_advanced_features.js"
+  },
+  "keywords": [
+    "construction",
+    "contractor-management",
+    "measurement-book",
+    "running-bills",
+    "ra-bills",
+    "audit-trail",
+    "modular"
+  ],
+  "author": "Antigravity",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}

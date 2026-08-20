@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TwishhBuild — Next-Gen Construction Contractor & Measurement Management System</title>
+  <meta name="description" content="TwishhBuild is an enterprise construction contractor management ERP engineered for physical bill entries, laser measurement verification, rate concealment, cumulative ledgers, material deductions, and 2-stage DLP retention releases.">
+  <link rel="icon" href="/assets/logo.png">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/landing.css">
+</head>
+<body>
+
+  <!-- BACKGROUND MESH & AMBIENT GLOW ORBS -->
+  <div class="bg-mesh-grid"></div>
+  <div class="ambient-glow glow-blue"></div>
+  <div class="ambient-glow glow-gold"></div>
+  <div class="ambient-glow glow-indigo"></div>
+  <div class="ambient-glow glow-emerald"></div>
+
+  <!-- NAVIGATION -->
+  <nav class="lp-nav">
+    <div class="lp-container">
+      <div class="lp-nav-inner">
+        <a href="/" class="lp-brand">
+          <img src="/assets/logo.png" alt="TwishhBuild Logo">
+          <span class="lp-brand-text">Twishh<span class="brand-amber">Build</span></span>
+          <span class="lp-brand-tag">ERP 2.0</span>
+        </a>
+
+        <ul class="lp-nav-links">
+          <li><a href="#workflows">Workflows</a></li>
+          <li><a href="#features">Core Features</a></li>
+          <li><a href="#personas">Role Hub</a></li>
+          <li><a href="#calculator">ROI Calculator</a></li>
+        </ul>
+
+        <div class="lp-nav-actions">
+          <button type="button" class="lp-theme-toggle" onclick="landing.toggleTheme()" title="Toggle Dark / Light Mode" aria-label="Toggle Theme">
+            <span id="lp-theme-icon">☀️</span>
+          </button>
+          <button type="button" class="lp-btn lp-btn-accent" onclick="landing.showQuickStartModal()">
+            <span>⚡</span> Quick Start
+          </button>
+          <a href="/app" class="lp-btn lp-btn-outline">
+            <span>🔐</span> Sign In
+          </a>
+          <a href="/app" class="lp-btn lp-btn-primary">
+            <span>🚀</span> Launch ERP
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="lp-hero">
+    <div class="lp-container">
+      <div class="lp-badge-pill">
+        <span class="live-dot-beacon"></span>
+        <span>Enterprise Construction Contractor ERP • Zero Billing Leakage</span>
+      </div>
+
+      <h1>
+        Next-Generation <br>
+        <span class="gradient-text">Contractor & Measurement</span> <span class="gradient-accent">Operating System</span>
+      </h1>
+
+      <p class="lp-hero-subtitle">
+        Eliminate multi-crore construction billing leakages with dual-stage physical verification, zero-bias rate concealment for site engineers, automated material recovery, and standard progressive cumulative ledgers.
+      </p>
+
+      <div class="lp-hero-actions">
+        <button type="button" class="lp-btn lp-btn-accent lp-btn-lg" onclick="landing.showQuickStartModal()">
+          <span>⚡</span> Quick Start Company Workspace
+        </button>
+        <a href="/app" class="lp-btn lp-btn-primary lp-btn-lg">
+          <span>🚀</span> Enter Main Work Portal
+        </a>
+        <a href="#personas" class="lp-btn lp-btn-outline lp-btn-lg">
+          <span>👀</span> Explore Role Portals
+        </a>
+      </div>
+
+      <!-- HERO PREVIEW CARD -->
+      <div class="lp-hero-preview">
+        <div class="lp-hero-preview-inner">
+          <div class="lp-preview-topbar">
+            <div class="lp-window-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <div style="font-size: 12px; font-family: var(--font-mono); color: #94a3b8; display: flex; align-items: center; gap: 6px;">
+              <span>🏗️</span> Twishh<span class="brand-amber">Build</span> ERP • Progressive Cumulative Ledger Hub
+            </div>
+            <div style="font-size: 11px; background: rgba(16,185,129,0.15); color: #10b981; padding: 3px 10px; border-radius: 6px; font-weight: 700; border: 1px solid rgba(16,185,129,0.3);">
+              ● Live System Synchronized
+            </div>
+          </div>
+
+          <div class="lp-preview-screen">
+            <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 20px; text-align: left;">
+              <div class="hero-kpi-card blue">
+                <div style="font-size: 11px; color: var(--text-muted); font-weight: 700; text-transform: uppercase;">Revised Contract Value</div>
+                <div style="font-size: 22px; font-weight: 900; color: var(--text-main); margin-top: 4px; font-family: var(--font-display);">₹2,62,50,000</div>
+                <div style="font-size: 11.5px; color: var(--primary); margin-top: 2px; font-weight: 600;">1,05,000 sqft Base Scope</div>
+              </div>
+              <div class="hero-kpi-card gold">
+                <div style="font-size: 11px; color: var(--text-muted); font-weight: 700; text-transform: uppercase;">Cumulative Billed</div>
+                <div style="font-size: 22px; font-weight: 900; color: #f59e0b; margin-top: 4px; font-family: var(--font-display);">₹1,43,08,000</div>
+                <div style="font-size: 11.5px; color: var(--text-muted); margin-top: 2px;">Against Verified MBs (54.5%)</div>
+              </div>
+              <div class="hero-kpi-card rose">
+                <div style="font-size: 11px; color: var(--text-muted); font-weight: 700; text-transform: uppercase;">Material Deductions</div>
+                <div style="font-size: 22px; font-weight: 900; color: #f43f5e; margin-top: 4px; font-family: var(--font-display);">-₹3,40,000</div>
+                <div style="font-size: 11.5px; color: var(--text-muted); margin-top: 2px;">Cement & Diesel Recovered</div>
+              </div>
+              <div class="hero-kpi-card emerald">
+                <div style="font-size: 11px; color: var(--text-muted); font-weight: 700; text-transform: uppercase;">2-Stage Retention Held</div>
+                <div style="font-size: 22px; font-weight: 900; color: #10b981; margin-top: 4px; font-family: var(--font-display);">₹7,15,400</div>
+                <div style="font-size: 11.5px; color: #10b981; margin-top: 2px; font-weight: 600;">50% Handover / 50% DLP</div>
+              </div>
+            </div>
+
+            <div style="display: flex; justify-content: space-between; align-items: center; background: rgba(56,189,248,0.08); border: 1px solid rgba(56,189,248,0.25); border-radius: 12px; padding: 14px 22px;">
+              <span style="font-size: 14px; color: var(--text-main);">
+                📊 <strong>Twishh<span class="brand-amber">Build</span> Progressive Ledger Sheet</strong> synchronized with real-time site verification.
+              </span>
+              <a href="/app" class="lp-btn lp-btn-primary lp-btn-sm" style="padding: 8px 16px; font-weight: 700;">
+                View Live Ledger ➔
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- METRICS STRIP -->
+  <section class="lp-metrics-strip">
+    <div class="lp-container">
+      <div class="lp-metrics-grid">
+        <div class="lp-metric-item">
+          <div class="number primary">100%</div>
+          <div class="label">Rates Concealment for Site Engineers (Zero-Bias Checks)</div>
+        </div>
+        <div class="lp-metric-item">
+          <div class="number accent">₹0</div>
+          <div class="label">Billing Leakage via Automated Variance Checks</div>
+        </div>
+        <div class="lp-metric-item">
+          <div class="number primary">2-Stage</div>
+          <div class="label">Defect Liability Period (DLP) Retention Clearance</div>
+        </div>
+        <div class="lp-metric-item">
+          <div class="number accent">1-Click</div>
+          <div class="label">Excel / CSV Exports for ERP & Tally Audits</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKFLOWS SECTION -->
+  <section class="lp-section" id="workflows">
+    <div class="lp-container">
+      <div class="lp-section-header">
+        <div class="lp-section-tag">Standardized Process</div>
+        <h2 class="lp-section-title">5-Stage Progressive Billing Lifecycle</h2>
+        <p class="lp-section-desc">
+          Structured end-to-end workflow preventing financial leakage from quotation approval to final retention release.
+        </p>
+      </div>
+
+      <div class="workflow-track">
+        <div class="workflow-step-card">
+          <div class="workflow-step-number">1</div>
+          <h4 style="font-size: 15px; font-weight: 800; color: var(--text-main); margin-bottom: 6px;">Quotation & Baseline</h4>
+          <p style="font-size: 12.5px; color: var(--text-muted);">Contractor submits itemized rates & scope; locked into baseline work order upon approval.</p>
+        </div>
+
+        <div class="workflow-step-card">
+          <div class="workflow-step-number">2</div>
+          <h4 style="font-size: 15px; font-weight: 800; color: var(--text-main); margin-bottom: 6px;">Physical Bill & MB</h4>
+          <p style="font-size: 12.5px; color: var(--text-muted);">Contractor logs physical hardcopy invoice and itemized dimensional measurements (L×B×H).</p>
+        </div>
+
+        <div class="workflow-step-card">
+          <div class="workflow-step-number">3</div>
+          <h4 style="font-size: 15px; font-weight: 800; color: var(--text-main); margin-bottom: 6px;">Dual Laser Verification</h4>
+          <p style="font-size: 12.5px; color: var(--text-muted);">Site Engineer performs on-site check with financial rates strictly concealed for 100% bias-free entry.</p>
+        </div>
+
+        <div class="workflow-step-card">
+          <div class="workflow-step-number">4</div>
+          <h4 style="font-size: 15px; font-weight: 800; color: var(--text-main); margin-bottom: 6px;">Variance & Deductions</h4>
+          <p style="font-size: 12.5px; color: var(--text-muted);">Director reviews difference sheet; automatically applies 1% TDS, material debits & retention.</p>
+        </div>
+
+        <div class="workflow-step-card">
+          <div class="workflow-step-number">5</div>
+          <h4 style="font-size: 15px; font-weight: 800; color: var(--text-main); margin-bottom: 6px;">Cheque & Ledger Sync</h4>
+          <p style="font-size: 12.5px; color: var(--text-muted);">Disburse payment via cheque/RTGS and update live cumulative ledger and DLP warranty lock.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4-PERSONA ROLE ENGINE SECTION -->
+  <section class="lp-section lp-section-alt" id="personas">
+    <div class="lp-container">
+      <div class="lp-section-header">
+        <div class="lp-section-tag">Role-Based Ecosystem</div>
+        <h2 class="lp-section-title">Built for Every Stakeholder on the Construction Site</h2>
+        <p class="lp-section-desc">
+          Four dedicated personas connected seamlessly with strict role segregation and commercial security.
+        </p>
+      </div>
+
+      <!-- Persona Switcher Buttons -->
+      <div class="lp-persona-tabs">
+        <button class="lp-persona-btn active" data-role="contractor" onclick="landing.setPersona('contractor')">
+          <span>🏗️</span> Contractor / Vendor
+        </button>
+        <button class="lp-persona-btn" data-role="engineer" onclick="landing.setPersona('engineer')">
+          <span>👷‍♂️</span> Site Engineer
+        </button>
+        <button class="lp-persona-btn" data-role="director" onclick="landing.setPersona('director')">
+          <span>💼</span> Director & Accounts
+        </button>
+        <button class="lp-persona-btn" data-role="admin" onclick="landing.setPersona('admin')">
+          <span>👨‍💼</span> Administrator
+        </button>
+      </div>
+
+      <!-- Persona Dynamic Content Box -->
+      <div class="lp-persona-content">
+        <div class="lp-persona-info" id="persona-info-container">
+          <!-- Populated by JS -->
+        </div>
+
+        <div class="lp-persona-card-preview" id="persona-preview-container">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CORE FEATURES GRID -->
+  <section class="lp-section" id="features">
+    <div class="lp-container">
+      <div class="lp-section-header">
+        <div class="lp-section-tag">Enterprise Capabilities</div>
+        <h2 class="lp-section-title">Engineered to Standardize Site Operations</h2>
+        <p class="lp-section-desc">
+          Everything developers and site directors need to manage multi-crore civil, structural, and finishing work orders.
+        </p>
+      </div>
+
+      <div class="lp-grid-3">
+        <!-- Feature 1 -->
+        <div class="lp-card">
+          <div class="lp-card-icon">📐</div>
+          <h4>Measurement Book (MB) Engine</h4>
+          <p>
+            Supports both itemized dimensional measurement entries (Length × Breadth × Height) and flat/point area units with instant automated sum calculations.
+          </p>
+          <div class="lp-card-tag">Dual-Stage Verification</div>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="lp-card">
+          <div class="lp-card-icon amber">⚖️</div>
+          <h4>Automated Variance Calculation</h4>
+          <p>
+            Instantly flags discrepancies between Contractor Claimed Quantity and Site Engineer Physical Verified Quantity with percentage difference alerts.
+          </p>
+          <div class="lp-card-tag">Zero Over-Billing</div>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="lp-card">
+          <div class="lp-card-icon green">📑</div>
+          <h4>Progressive Cumulative Ledger</h4>
+          <p>
+            Tracks basic contract value, progressive cumulative billed totals, 1% statutory TDS deductions, retention holdings, and balance remaining.
+          </p>
+          <div class="lp-card-tag">Standardized Format</div>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="lp-card">
+          <div class="lp-card-icon amber">💼</div>
+          <h4>Material & Advance Recovery</h4>
+          <p>
+            Seamlessly deduct developer-supplied bulk materials (Cement bags, Rebar Steel, Diesel) and recover mobilization advances directly from running bills.
+          </p>
+          <div class="lp-card-tag">Auto-Debit Vouchers</div>
+        </div>
+
+        <!-- Feature 5 -->
+        <div class="lp-card">
+          <div class="lp-card-icon green">🛡️</div>
+          <h4>2-Stage DLP Warranty Release</h4>
+          <p>
+            Splits retention release safely: 50% upon final physical handover and remaining 50% locked until completion of Defect Liability Period (DLP).
+          </p>
+          <div class="lp-card-tag">50:50 Milestone Split</div>
+        </div>
+
+        <!-- Feature 6 -->
+        <div class="lp-card">
+          <div class="lp-card-icon indigo">📊</div>
+          <h4>1-Click Excel & CSV Export</h4>
+          <p>
+            Export progressive ledgers and itemized measurement book records into Excel and CSV for accounting software (Tally / SAP / ERP) and audit compliance.
+          </p>
+          <div class="lp-card-tag">Tally & SAP Ready</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROI & SAVINGS CALCULATOR -->
+  <section class="lp-section lp-section-alt" id="calculator">
+    <div class="lp-container">
+      <div class="lp-section-header">
+        <div class="lp-section-tag">Quantifiable Value</div>
+        <h2 class="lp-section-title">Calculate Your Construction Savings</h2>
+        <p class="lp-section-desc">
+          Estimate direct savings achieved by eliminating unverified over-billing and tracking developer-supplied materials.
+        </p>
+      </div>
+
+      <div class="lp-calculator-box">
+        <div>
+          <div class="lp-calc-control">
+            <div class="lp-calc-label">
+              <span>Total Contract / Project Value:</span>
+              <span style="color: var(--accent-gold); font-weight: 800; font-size: 17px;" id="calc-contract-display">₹2.00 Crore</span>
+            </div>
+            <input type="range" class="lp-calc-slider" id="calc-contract-size" min="20" max="2000" step="10" value="200" oninput="landing.calculateROI()">
+            <div style="display: flex; justify-content: space-between; font-size: 12px; color: var(--text-dim); margin-top: 8px;">
+              <span>₹20 Lakhs</span>
+              <span>₹10 Crore</span>
+              <span>₹20 Crore</span>
+            </div>
+          </div>
+
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 24px;">
+            <div style="background: var(--kpi-bg); border: 1px solid var(--border-subtle); padding: 18px; border-radius: 14px;">
+              <div style="font-size: 12px; color: var(--text-muted); font-weight: 600;">Prevented MB Over-Claims (3.5% avg)</div>
+              <div style="font-size: 22px; font-weight: 800; color: var(--primary); margin-top: 6px; font-family: var(--font-display);" id="calc-savings-display">₹7,00,000</div>
+            </div>
+
+            <div style="background: var(--kpi-bg); border: 1px solid var(--border-subtle); padding: 18px; border-radius: 14px;">
+              <div style="font-size: 12px; color: var(--text-muted); font-weight: 600;">Recovered Material & Advance Slippage (2.0% avg)</div>
+              <div style="font-size: 22px; font-weight: 800; color: var(--emerald); margin-top: 6px; font-family: var(--font-display);" id="calc-recovery-display">₹4,00,000</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lp-calc-result-card">
+          <div style="font-size: 12.5px; text-transform: uppercase; letter-spacing: 1.2px; color: #cbd5e1; font-weight: 700;">
+            Estimated Project Cost Savings
+          </div>
+          <div class="lp-calc-result-val" id="calc-total-savings">₹11,00,000</div>
+          <div style="font-size: 12.5px; color: #94a3b8; margin-bottom: 24px; line-height: 1.5;">
+            Direct bottom-line savings per project via Twishh<span class="brand-amber">Build</span> automated verification and progressive reconciliation.
+          </div>
+          <a href="/app" class="lp-btn lp-btn-accent lp-btn-lg">
+            <span>🚀</span> Start Saving with Twishh<span class="brand-amber">Build</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="lp-section">
+    <div class="lp-container">
+      <div class="lp-cta-banner">
+        <h2>Ready to Standardize Your Construction Billing?</h2>
+        <p>
+          Join modern real estate developers, site project engineers, and contractors managing progressive billing with 100% audit confidence.
+        </p>
+        <div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;">
+          <a href="/app" class="lp-btn lp-btn-accent lp-btn-lg">
+            <span>🚀</span> Enter Main Work Portal
+          </a>
+          <button type="button" class="lp-btn lp-btn-outline lp-btn-lg" onclick="landing.showQuickStartModal()">
+            <span>⚡</span> Register Company Workspace
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="lp-footer">
+    <div class="lp-container">
+      <div class="lp-footer-grid">
+        <div class="lp-footer-brand">
+          <div style="display: flex; align-items: center; gap: 10px;">
+            <img src="/assets/logo.png" alt="TwishhBuild" style="height: 38px;">
+            <span style="font-family: var(--font-display); font-size: 22px; font-weight: 800; color: #fff;">Twishh<span class="brand-amber">Build</span></span>
+          </div>
+          <p>
+            Enterprise Construction Contractor & Progressive Billing Operating System. Built for modern civil and real estate infrastructure developers.
+          </p>
+        </div>
+
+        <div class="lp-footer-col">
+          <h5>Role Portals</h5>
+          <ul>
+            <li><a href="/app">Administrator Hub</a></li>
+            <li><a href="/app">Site Engineer Portal</a></li>
+            <li><a href="/app">Director & Accounts</a></li>
+            <li><a href="/app">Contractor Workspace</a></li>
+          </ul>
+        </div>
+
+        <div class="lp-footer-col">
+          <h5>Core Modules</h5>
+          <ul>
+            <li><a href="/app">Measurement Book (MB)</a></li>
+            <li><a href="/app">Cumulative Progressive Ledger</a></li>
+            <li><a href="/app">DLP Warranty Tracker</a></li>
+            <li><a href="/app">Immutable Audit Trail</a></li>
+          </ul>
+        </div>
+
+        <div class="lp-footer-col">
+          <h5>Security & Compliance</h5>
+          <ul>
+            <li><a href="#features">Zero-Bias Rate Concealment</a></li>
+            <li><a href="#features">1% Statutory TDS Automation</a></li>
+            <li><a href="#features">SHA-256 Audit Integrity</a></li>
+            <li><a href="#features">1-Click Excel / CSV Export</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="lp-footer-bottom">
+        <div>© 2026 Twishh<span class="brand-amber">Build</span>. All rights reserved.</div>
+        <div style="font-family: var(--font-mono); font-size: 12px; color: #64748b;">
+          Production Edition v2.0 • Enterprise Standard
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- QUICK START REGISTRATION MODAL (MATCHING USER SPECIFIED MOCKUP) -->
+  <div class="lp-quickstart-overlay" id="lp-quickstart-overlay" onclick="if(event.target === this) landing.closeQuickStartModal()">
+    <div class="lp-quickstart-card" role="dialog" aria-labelledby="qs-heading">
+      <button type="button" class="lp-quickstart-close" onclick="landing.closeQuickStartModal()" title="Close Modal">✕</button>
+      
+      <div class="lp-quickstart-header">
+        <h2 class="lp-quickstart-title" id="qs-heading">QUICK START</h2>
+        <p class="lp-quickstart-subtitle">Provision your company workspace in seconds.</p>
+      </div>
+
+      <form id="lp-quickstart-form" onsubmit="landing.handleQuickStartSubmit(event)">
+        <div class="lp-quickstart-grid">
+          <div class="lp-qs-field">
+            <label class="lp-qs-label">COMPANY NAME</label>
+            <div class="lp-qs-input-wrap">
+              <span class="lp-qs-input-icon">🖥️</span>
+              <input type="text" id="qs-company-name" class="lp-qs-input" placeholder="Acme Corp" required autocomplete="organization">
+            </div>
+          </div>
+
+          <div class="lp-qs-field">
+            <label class="lp-qs-label">ADMIN NAME</label>
+            <div class="lp-qs-input-wrap">
+              <span class="lp-qs-input-icon">👤</span>
+              <input type="text" id="qs-admin-name" class="lp-qs-input" placeholder="John Doe" required autocomplete="name">
+            </div>
+          </div>
+
+          <div class="lp-qs-field">
+            <label class="lp-qs-label">WORK EMAIL</label>
+            <div class="lp-qs-input-wrap">
+              <span class="lp-qs-input-icon">✉️</span>
+              <input type="email" id="qs-work-email" class="lp-qs-input" placeholder="admin@company.com" required autocomplete="email">
+            </div>
+          </div>
+
+          <div class="lp-qs-field">
+            <label class="lp-qs-label">SECURITY KEY</label>
+            <div class="lp-qs-input-wrap">
+              <span class="lp-qs-input-icon">🛡️</span>
+              <input type="password" id="qs-password" class="lp-qs-input" placeholder="••••••••" required autocomplete="new-password">
+            </div>
+          </div>
+        </div>
+
+        <div class="lp-qs-terms">
+          <input type="checkbox" id="qs-terms" required checked>
+          <label for="qs-terms" style="cursor: pointer; margin-bottom: 0;">
+            I agree to the <a href="javascript:void(0)" onclick="alert('TwishhBuild Terms of Service: Multi-tenant data privacy and security guaranteed.')">TERMS OF SERVICE</a> AND <a href="javascript:void(0)" onclick="alert('TwishhBuild Privacy Policy: Your company data is isolated with zero cross-tenant access.')">PRIVACY POLICY</a>.
+          </label>
+        </div>
+
+        <button type="submit" class="lp-qs-submit-btn" id="qs-submit-btn">
+          <span>Launch Platform</span> <span>→</span>
+        </button>
+
+        <div id="qs-status-msg" style="display: none; margin-top: 14px; padding: 10px 14px; border-radius: 8px; font-size: 12.5px; font-weight: 600; text-align: center;"></div>
+      </form>
+    </div>
+  </div>
+
+  <script src="/js/landing.js"></script>
+</body>
+</html>
